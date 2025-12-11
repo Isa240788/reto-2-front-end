@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="e">
+<head>
+    <!-- ETIQUETAS META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>..::Formulario de prueba de HTML5::..</title>
+</head>
+<body>
+    <h1>Formulario 1</h1>
+    <section>
+        <form action="" method="get">
+            <div>
+                <!-- Nombre, con un control de tipo texto obligatorio y con autofoco -->
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus>
+            </div><br>
+            <div>
+                <!-- Correo electrónico, con un control de tipo email obligatorio -->
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="mensaje" placeholder="example@ejemplo.com" required>
+            </div><br>
+            <div>
+                <!-- URL, con un control de tipo url que muestre la ayuda "Escribe la URL de tu página web personal" -->
+                <label for="url_personal">URL:</label>
+                <input type="url" id="url_personal" name="url_personal" placeholder="Escribe la URL de tu página">
+            </div><br>
+            <div>
+                <!-- Fecha, con un control de tipo date -->
+                <label for="fecha_evento">Fecha:</label>
+                <input type="date" id="fecha_evento" name="fecha_evento">
+            </div> <br>
+            <div>
+                <!-- Tiempo, con un control de tipo time -->
+                <label for="hora_evento">Tiempo:</label>
+                <input type="time" id="hora_evento" name="hora_evento">
+            </div> <br>
+            <div>
+                <!-- Fecha y hora, con un control de tipo datetime -->
+                <label for="fechaHora">Fecha y Hora:</label>
+                <!-- Ocupe esta descripción como se ve en la segunda visualización -->
+                <input type="datetime-local" id="fechaHora" name="fechaHora"> 
+                <!-- <input type="date" id="fechaHora" name="fechaHora">
+                <input type="time" id="fechaHora" name="fechaHora"> 
+                ocupe esta configuración en la primera visualización-->
+            </div><br>
+            <div>
+                <!-- Mes, con un control de tipo month -->
+                <label for="mes">Mes:</label>
+                <input type="month" id="mes" name="mes">
+            </div> <br>
+            <div>
+                <!-- Semana, con un control de tipo week. -->
+                <label for="semana">Semana:</label>
+                <input type="week" id="semana" name="semana">
+            </div><br>
+            <div>
+                <!-- Número, con un control de tipo number que limite la entrada a un valor entre -10 y 10 -->
+                <label for="number">Número (min -10, max 10):</label>
+                <input type="number" id="number" name="number" min="-10" max="10">
+            </div><br>
+            <div>
+                <!-- Teléfono, con un control de tipo tel. -->
+                <label for="telefono">Télefono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 (9) 123 4567">
+            </div><br>
+            <div>
+                <!-- Término de búsqueda, con un control de tipo search -->
+                <label for="search">Término de Búsqueda:</label>
+                <input type="search" id="search" name="search">
+            </div><br>
+            <div>
+                <!-- Color favorito, con un control de tipo color -->
+                <label for="color">Color Favorito:</label>
+                <input type="color" id="color" name="color">
+            </div><br>
+            <!-- Un botón de envío -->
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</body>
+</html>
